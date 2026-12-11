@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Alert Blinking Animation */
+@keyframes blink {
+  0%, 49% {
+    background-color: rgb(254, 242, 242);
+    border-color: rgb(220, 38, 38);
+  }
+  50%, 100% {
+    background-color: rgb(220, 38, 38);
+    border-color: rgb(220, 38, 38);
+  }
+}
+
+.animate-pulse {
+  animation: blink 1s infinite;
+}
+
+/* Smooth transitions */
+.transition {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
